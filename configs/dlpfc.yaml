@@ -1,0 +1,10 @@
+# dlpfc dataset configuration (placeholder — adjust paths/params)
+dataset: dlpfc
+sample_id: ""            # e.g. 151676 for DLPFC, P1/P2 for GBM
+test_ratio: 0.2
+hidden_channels: 96
+out_channels: 16
+latent_dim: 16
+epochs: 200
+lr: 0.001
+seed: 0

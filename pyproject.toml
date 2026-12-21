@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tgraasp"
+version = "0.1.0"
+description = "Graph-attention autoencoder for spatial-transcriptomics cell-cell connectivity inference"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "matplotlib",
+    "seaborn",
+    "scikit-learn",
+    "networkx",
+    "scanpy",
+    "anndata",
+    "statsmodels",
+    "torch==2.0.1+cu118",
+    "torch-scatter",
+    "torch-sparse",
+    "torch-geometric==2.3.1",
+]
+
+[tool.setuptools]
+packages = ["tgraasp"]

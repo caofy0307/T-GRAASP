@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data / models / large binaries
+*.pkl
+*.npy
+*.h5
+*.h5ad
+*.npz
+data/*.txt
+data/*.csv
+data/*.tsv
+nohup.out
+
+# Figures / results (regenerate them)
+results/*
+*.pdf
+*.png
+*.svg
+
+# Environment
+.venv/
+env/
+
+# OS / editor
+.DS_Store
+*.swp

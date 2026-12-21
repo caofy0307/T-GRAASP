@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use T-GRAASP in your research, please cite it as below."
+title: "T-GRAASP: a graph-attention autoencoder for cell-cell connectivity inference in spatial transcriptomics"
+authors:
+  - family-names: Cao
+    given-names: Fengyang
+year: 2026
+# doi: ""            # add DOI once published
+license: MIT
